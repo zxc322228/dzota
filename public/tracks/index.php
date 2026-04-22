@@ -25,89 +25,18 @@ $head = '
 ?>
 
 <?php 
-$content = '     
-	<h1>Треки</h1> 
-	<table> 
-	<tr> 
-	<th>ID трека</th> 
-	<th>Название песни</th> 
-	<th>Примечание</th> 
-	</tr> 
-	<tr> 
-	<td>37</td> 
-	<td>Hells Bells 
-	<br><span class="td_info">подробнее...</span> 
-	</td> 
-	<td></td> 
-	</tr> 
-	<tr> 
-	<td>39</td> 
-	<td>What Do You Do for Money Honey 
-	<br><span class="td_info">подробнее...</span> 
-</td> 
-<td></td> 
-</tr> 
-<tr> 
-<td>40</td> 
-<td>Given the Dog a Bone 
-<br><span class="td_info">подробнее...</span> 
-</td> 
-<td></td> 
-</tr> 
-<tr> 
-<td>41</td> 
-<td>Let Me Put My Love Into You 
-<br><span class="td_info">подробнее...</span> 
-</td> 
-<td></td> 
-</tr> 
-<tr> 
-<td>19</td> 
-<td>Sun King 
-<br><span class="td_info">подробнее...</span> 
-</td> 
-<td></td> 
-</tr> 
-    <tr> 
-        <td>20</td> 
-        <td>Mean Mr Mustard 
-            <br><span class="td_info">подробнее...</span> 
-        </td> 
-        <td></td> 
-    </tr> 
-    <tr> 
-        <td>21</td> 
-        <td>Polythene Pam 
-            <br><span class="td_info">подробнее...</span> 
-        </td> 
-        <td></td> 
-    </tr> 
-    <tr> 
-        <td>22</td> 
-        <td>Shine On You Crazy Diamond (Part One) 
-            <br><span class="td_info">подробнее...</span> 
-        </td> 
-        <td></td> 
-    </tr> 
-    <tr> 
-        <td>23</td> 
-        <td>Welcome to the Machine 
-            <br><span class="td_info">подробнее...</span> 
-        </td> 
-        <td></td> 
-    </tr> 
-    <tr> 
-        <td>50</td> 
-        <td>Unhappy Girl 
-            <br><span class="td_info">подробнее...</span> 
-        </td> 
-        <td></td> 
-    </tr> 
- 
-</table>       
-
-		</div>
-	</div>'
+$content = array(
+array('id_track'=>'1','name'=>'Back in the Saddle','note'=>'','id_album'=>'10'),
+array( 'id_track'=>'2','name'=>'Last Child','note'=>'','id_album'=>'10'),
+array( 'id_track'=>'3','name'=>'Rats in the Cellar','note'=>'','id_album'=>'10'),
+array( 'id_track'=>'4','name'=>'Combination','note'=>'','id_album'=>'10'),
+array('id_track'=>'5','name'=>'Sick As a Dog','note'=>'','id_album'=>'10'),
+array('id_track'=>'6','name'=>'Come Together','note'=>'','id_album'=>'10'),
+array('id_track'=>'7','name'=>'Get the Lead Out','note'=>'','id_album'=>'10'),
+array('id_track'=>'8','name'=>'Lick and a Promise','note'=>'','id_album'=>'10'),
+array( 'id_track'=>'9','name'=>'Home Tonight','note'=>'','id_album'=>'10'),
+array( 'id_track'=>'10','name'=>'Come Together','note'=>'','id_album'=>'4')
+);
 ?>
 <?php
 	$footer = '
@@ -136,7 +65,7 @@ $content = '
 		</div>'
 ?>
 
-<!DOCYPE html>
+<!DOCTYPE html>
 <html lang="ru">
 
 <head>
@@ -149,11 +78,18 @@ $content = '
 			<?php echo $header; ?>
 		</div>
 	</header>
-<div class="main ins">
-  …
-    <div class="content ins">
-			<?php echo $content; ?>
+
+	<div class="main ins">
+		<div class="content ins">
+			<h1>Треки</h1>
+			<?php 
+				echo '<pre>';
+				print_r($content);
+				echo '</pre>';
+			?>
 		</div>
+	</div>
+
 	<footer>
 		<div class="content">
 			<?php echo $footer; ?>

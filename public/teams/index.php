@@ -21,33 +21,18 @@
 			</nav>
 		</div>'
 ?>
+<?php
 
-<?php 
-$content = '
-<h1>Группы</h1> 
-<div class="card"> 
-<img src="../assets/teams/acdc.jpg" class="teams_img"> 
-<div class="card_text"> 
-<h3>AC/DC</h3> 
-<p>Страна: <b>Австралия</b></p> 
-<p>Год основания: <b>1970</b></p> 
-<p>Стиль группы: <b>Хард-блюз-рок</b></p> 
-<span class="td_info">подробнее...</span> 
-</div> 
-</div> 
-<div class="card"> 
-<img src="../assets/teams/aerosmith.jpg" class="teams_img"> 
-<div class="card_text"> 
-<h3>Aerosmith</h3> 
-<p>Страна: <b>США</b></p> 
-<p>Год основания: <b>1970</b></p> 
-<p>Стиль группы: <b>Хард-рок</b></p> 
-<span class="td_info">подробнее...</span> 
-</div> 
-</div>
-		</div>
-</div>'
-?>
+$content = array(
+ array( 'id_team'=>'1','name'=>'Aerosmith','alias'=>'aerosmith','country'=>'США','content'=>'','date'=>'1970','style'=>'хард-рок','path'=>'assets/teams/aerosmith.jpg','note'=>NULL),
+ array( 'id_team'=>'2','name'=>'Pink Floyd','alias'=>'pink-floyd','country'=>'Великобритания','content'=>'','date'=>'1965','style'=>'психоделический-рок','path'=>'assets/teams/pink-floyd.jpg','note'=>NULL),
+ array( 'id_team'=>'3','name'=>'The Beatles','alias'=>'the-beatles','country'=>'Великобритания','content'=>'','date'=>'1960','style'=>'рок-н-ролл','path'=>'assets/teams/beatles.jpg','note'=>NULL),
+ array( 'id_team'=>'4','name'=>'AC/DC','alias'=>'ac-dc','country'=>'Австралия','content'=>'','date'=>'1973','style'=>'хард-блюз-рок','path'=>'assets/teams/acdc.jpg','note'=>NULL),
+ array( 'id_team'=>'5','name'=>'Scorpions','alias'=>'scorpions','country'=>'ФРГ','content'=>'','date'=>'1965','style'=>'хард-рок','path'=>'assets/teams/scorpions_.jpg','note'=>NULL),
+ array( 'id_team' =>'6','name'=>'Ленинград','alias'=>'ленинград','country'=>'Россия','content'=>'','date'=>'1997','style'=>'ска, фолк, панк','path'=>'assets/teams/leningrad.jpg','note'=>NULL)
+ );
+ ?>
+
 
 <?php
 	$footer = '
@@ -76,7 +61,7 @@ $content = '
 		</div>'
 ?>
 
-<!DOCYPE html>
+<!DOCTYPE html>
 <html lang="ru">
 
 <head>
@@ -90,10 +75,17 @@ $content = '
 		</div>
 	</header>
 
-<div class="main ins">
-  …
-    <div class="content ins">
-			<?php echo $content; ?>
+	<div class="main ins">
+		<div class="content ins">
+			<h1>Группы</h1>
+			<?php 
+				echo '<pre>';
+				print_r($content);
+				echo '</pre>';
+			?>
+		</div>
+	</div>
+
 	<footer>
 		<div class="content">
 			<?php echo $footer; ?>
